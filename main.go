@@ -42,7 +42,7 @@ func main() {
 		os.Exit(1)
 	}
 
-	// Initialize Handler intance
+	// Initialize Handler instance
 	handler := adaptor.New(cfg, log)
 	service.Handler = handler
 	service.StartedAt = time.Now()
