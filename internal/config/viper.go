@@ -9,7 +9,7 @@ type Viper struct {
 	instance *viper.Viper
 }
 
-// NewViper intializes a viper instance and dependencies
+// NewViper initializes a viper instance and dependencies
 func NewViper() (Handler, error) {
 	v := viper.New()
 	v.AddConfigPath(filepath)

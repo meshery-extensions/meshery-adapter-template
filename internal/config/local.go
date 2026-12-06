@@ -9,7 +9,7 @@ type Local struct {
 	store map[string]string
 }
 
-// NewLocal intializes a local instance and dependencies
+// NewLocal initializes a local instance and dependencies
 func NewLocal() (Handler, error) {
 	return &Local{
 		store: make(map[string]string),
